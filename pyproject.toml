@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "melastream"
+version = "0.1.0"
+description = "TV streaming interface for Init7 IPTV"
+license = "AGPL-3.0-only"
+requires-python = ">=3.12"
+dependencies = [
+    "PySide6>=6.5",
+    "python-mpv>=1.0",
+    "platformdirs>=4.0",
+]
+
+[project.scripts]
+melastream = "melastream.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/melastream"]
